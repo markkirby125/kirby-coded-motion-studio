@@ -1,10 +1,10 @@
 {
-  "provider_policy": "local-only: moss-nano-tts (narration/host), moss-voice (characters); cloud TTS out of policy since 2026-11-07",
+  "provider_policy": "local-only: GPU moss-tts (locked -r or -i + --seed per channel policy; fast_evidence forbids -i); cloud TTS out of policy since 2026-11-07",
   "characters": [
     {
       "character": "EXAMPLE",
-      "engine": "moss-voice",
-      "voice_or_ref": "<moss-voice description string, or moss-nano-tts reference-clip path or preset name>",
+      "engine": "moss-tts",
+      "voice_or_ref": "<moss-tts -r reference-clip path + --seed, or -i description + --seed where channel policy permits>",
       "style_note": "<=200 chars: character dialect/delivery steering only; proper-noun phonetic spellings live in bible/pronunciation.md",
       "locked_on": "YYYY-MM-DD",
       "test_sentence_result": "pass (per-second RMS ok, speech spans file)"

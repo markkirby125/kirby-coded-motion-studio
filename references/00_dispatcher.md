@@ -11,6 +11,8 @@ This skill is **generalised**. It never hardcodes channel canon. Every project c
 Sibling skill: `kirby-local-first-video-pipeline` owns the route-table/TTS-ledger doctrine and
 the `@route_table`/`@tts_ledger` templates. This skill consumes them; it does not duplicate them.
 
+**Canonical `agent-kb` ground truth:** Call `kb_get("yt.prod.rules")` (local voice/mastering/review axioms), `kb_get("yt.strategy.shorts_and_launch_playbook")` (Shorts/long-form benchmarks & launch hygiene), and `kb_get("yt.strategy.intro_15s_and_conversion_math")` (15s intro & end-screen bridge rules).
+
 ## 🏷️ Canonical Asset Tag Register
 
 | Asset Variable | Data Type | Role |
